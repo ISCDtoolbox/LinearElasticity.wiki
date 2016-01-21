@@ -33,4 +33,7 @@ Elastic will first look for the file `test.elas` associated with the mesh 'test.
 
 #####3. running elastic
 to run elastic, simply type
-`elastic test.mesh`
+
+    elastic test.mesh
+
+

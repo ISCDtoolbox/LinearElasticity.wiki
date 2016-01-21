@@ -59,3 +59,4 @@ Typical output looks like:
 
     ** Cumulative time: 6.990s.
 
+#####4. visualizing the result

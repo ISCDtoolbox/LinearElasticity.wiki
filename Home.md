@@ -1,3 +1,4 @@
 Welcome to the LinearElasticity wiki!
-Here are the...
+
+Elastic is a finite element solver for linear elasticity problems in two and three dimensions of space.
 

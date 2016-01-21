@@ -1,0 +1,28 @@
+### Setting up a simple problem
+
+This section explains how to set up a simple linear elasticity problem and solve it using P1 finite elements.   
+* **create/import a mesh**:   
+elastic requires the computational domain to be defined by a mesh composed of triangles or tetrahedra, described in the Inria `mesh` format.   
+To generate a mesh you can use `gmsh`, `freefem++` or any mesh generator you like or have access to.   
+Using `gmsh` if you have defined a .geo file (contour.geo for instance), you can generate a mesh of the domain described by this geometry by entering   
+`gmsh -2 contour.geo -o test.mesh`    
+this will produce a two dimensional mesh named test.mesh (Inria mesh format).
+
+* **define a parameter file**:   
+in this file, you will specify the boundary conditions (Dirichlet, Neumann), the gravity or body forces and the material properties (Lamé coefficients or Young modulus). A typical parameter file looks like   
+    Dirichlet
+    1
+    1 vertex v 0 0
+    
+    Load
+    1
+    2 edges n -0.2
+
+    Gravity
+    0 -9.81e2
+
+    Lame
+    1
+    0 186000. 3400.   `
+
+

@@ -32,3 +32,5 @@ in this example, one homogeneous Dirichlet condition is supplied and enforced on
 Elastic will first look for the file `test.elas` associated with the mesh 'test.mesh'. If not found, it will expect the generic file named `DEFAULT.elas` to contain the problem specifications.
 
 #####3. running elastic
+to run elastic, simply type
+`elastic test.mesh`

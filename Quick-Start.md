@@ -5,7 +5,9 @@ This section explains how to set up a simple linear elasticity problem and solve
 elastic requires the computational domain to be defined by a mesh composed of triangles or tetrahedra, described in the Inria `mesh` format.   
 To generate a mesh you can use `gmsh`, `freefem++` or any mesh generator you like or have access to.   
 Using `gmsh` if you have defined a .geo file (contour.geo for instance), you can generate a mesh of the domain described by this geometry by entering   
-`gmsh -2 contour.geo -o test.mesh`    
+
+    gmsh -2 contour.geo -o test.mesh
+    
 this will produce a two dimensional mesh named test.mesh (Inria mesh format).
 
 * **define a parameter file**:   

@@ -13,18 +13,18 @@ this will produce a two dimensional triangular mesh named 'test.mesh'.
 ##### 2. define a parameter file  
 in this file, you will specify the boundary conditions (Dirichlet, Neumann), the gravity or body forces and the material properties (Lamé coefficients or Young modulus). A typical parameter file looks like:
 
-    Dirichlet
+    Dirichlet      #specify homogeneous boundary conditions
     1
     1 vertex v 0 0
 
-    Load
+    Load           # surface load along the normal direction to the boundary
     1
     2 edges n -0.2
 
-    Gravity
+    Gravity        # body force
     0 -9.81e2
 
-    Lame
+    Lame           # material properties
     1
     0 186000.0 3400.0
 in this example, one homogeneous Dirichlet condition is supplied and enforced on all mesh vertices labelled '1', a load is exerted along the normal direction on edges labelled '2', the body force (right-hand side) is the gravity, and the domain material labelled '0' is characterized by two Lamé coefficients.

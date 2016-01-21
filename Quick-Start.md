@@ -60,3 +60,4 @@ Typical output looks like:
     ** Cumulative time: 6.990s.
 
 #####4. visualizing the result
+the file 'test.sol' produces by elastic contains the displacement field associated with the mesh vertices (P1 FEM). It can be visualized using 'medit' tool.

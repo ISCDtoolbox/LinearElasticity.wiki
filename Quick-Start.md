@@ -22,5 +22,6 @@ in this file, you will specify the boundary conditions (Dirichlet, Neumann), the
     Lame
     1
     0 186000.0 3400.0
+
 in this example, one homogeneous Dirichlet condition is supplied and enforced on all mesh vertices labelled '1'
 *

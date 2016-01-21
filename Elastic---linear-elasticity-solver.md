@@ -3,8 +3,16 @@ Welcome to the LinearElasticity wiki!
 Elastic is a finite element solver for linear elasticity problems in two and three dimensions of space.
 
 ### Contributors
+Contributions to elastic are warmly welcomed, but developers should familiarize themselves with the policy of the code before starting development. Specifically, membership of the developers team which allows commits to the elasticity master branch is restricted to people who have agreed to the policy, and all commits to master should follow the guidelines of the project development. 
+
 Always do everything in your own branch. 
 * Master is the main development branch that should always compile and pass all tests successfully. It is considered to be stable.
+
+#### Commit policy
+The following development policy applies for commits to master branch:
+*large developments should be preceded by an informal discussion with the main developers.
+*smaller feature additions do not require such discussion, if they will not affect other developer's work.
+*development should only take place on branches.
 
 #### Fixing a bug
 Create a new branch from master:
@@ -33,4 +41,3 @@ and commit all changes in the main branch
     git merge --no-ff logname/fix-matrix      # merge your work, potential conflicts will be resolved
     git commit -a -m "informative comments"   # remember, make informative comments about your changes
     git push
-

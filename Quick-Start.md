@@ -44,8 +44,8 @@ Typical output looks like:
        (C) Copyright 2006- , ICS-SU
 
     - LOADING DATA
-       carre.mesh: 5663 vertices, 257 edges, 11067 triangles
-       carre.elas: 4 conditions
+       test.mesh: 5663 vertices, 257 edges, 11067 triangles
+       test.elas: 4 conditions
     - COMPLETED: 0.024s
 
     ** MODULE ELASTIC: 5.0c
@@ -54,7 +54,7 @@ Typical output looks like:
     ** COMPLETED: 6.954s
 
     - WRITING DATA
-      carre.sol: 5663 data vectors
+      test.sol: 5663 data vectors
     - COMPLETED: 0.012s
 
     ** Cumulative time: 6.990s.

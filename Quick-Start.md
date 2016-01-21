@@ -29,4 +29,6 @@ in this file, you will specify the boundary conditions (Dirichlet, Neumann), the
     0 186000.0 3400.0
 in this example, one homogeneous Dirichlet condition is supplied and enforced on all mesh vertices labelled '1', a load is exerted along the normal direction on edges labelled '2', the body force (right-hand side) is the gravity, and the domain material labelled '0' is characterized by two Lamé coefficients.
 
-Elastic will first look for the file 'test.elas' associated with the mesh 'test.mesh'. If not found, it will expect the generic file named 'DEFAULT.elas' to contain the problem specifications.
+Elastic will first look for the file `test.elas` associated with the mesh 'test.mesh'. If not found, it will expect the generic file named `DEFAULT.elas` to contain the problem specifications.
+
+#####3. running elastic

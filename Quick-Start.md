@@ -36,4 +36,4 @@ to run elastic, simply type
 
     elastic test.mesh
 
-
+Alternatively, you can also use the options '+v' to increase the level of verbosity, eventually suppressing any output using the option '-v'.

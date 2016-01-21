@@ -9,7 +9,7 @@ Using `gmsh` if you have defined a .geo file (contour.geo for instance), you can
 this will produce a two dimensional mesh named test.mesh (Inria mesh format).
 
 * **define a parameter file**:   
-in this file, you will specify the boundary conditions (Dirichlet, Neumann), the gravity or body forces and the material properties (Lamé coefficients or Young modulus). A typical parameter file looks like   
+in this file, you will specify the boundary conditions (Dirichlet, Neumann), the gravity or body forces and the material properties (Lamé coefficients or Young modulus). A typical parameter file looks like
     Dirichlet
     1
     1 vertex v 0 0

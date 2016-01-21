@@ -1,6 +1,3 @@
-Welcome to the LinearElasticity wiki!
-
-Elastic is a finite element solver for linear elasticity problems in two and three dimensions of space.
 
 ### Contributors
 Contributions to elastic are warmly welcomed, but developers should familiarize themselves with the policy of the code before starting development. Specifically, membership of the developers team which allows commits to the elasticity master branch is restricted to people who have agreed to the policy, and all commits to master should follow the guidelines of the project development. 

@@ -11,7 +11,7 @@ this will produce a two dimensional mesh named test.mesh (Inria mesh format).
 * **define a parameter file**:   
 in this file, you will specify the boundary conditions (Dirichlet, Neumann), the gravity or body forces and the material properties (Lamé coefficients or Young modulus). A typical parameter file looks like:
 
-    Dirichlet
+    Dirichlet    
     1
     1 vertex v 0 0
     Load
@@ -21,6 +21,6 @@ in this file, you will specify the boundary conditions (Dirichlet, Neumann), the
     0 -9.81e2
     Lame
     1
-    0 186000. 3400.   `
+    0 186000. 3400.
 
-oui
+*oui

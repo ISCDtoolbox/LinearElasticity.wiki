@@ -22,4 +22,8 @@ The options and flags are:
     -v           suppress any message (for use with function call).
     +v           increase the verbosity level for output.
 
+    source_file.mesh      name of the mesh file
+    data_file.sol         name of file containing the initial solution or boundary conditions
+    output_file.sol       name of the output file (displacement field)
+
 #####Online tutorial

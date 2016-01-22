@@ -5,6 +5,6 @@ Contributions are welcomed and encouraged.
 
 * [[Setting up parameters]]
 * [[Tutorials]]
-** [[Tutorial 1: Dirichlet problem]]
+* [[Tutorial 1: Dirichlet problem]]
 * [[Developers doc]]
 * [[Contributions]]

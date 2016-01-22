@@ -26,4 +26,4 @@ The options and flags are:
     data_file.sol         name of file containing the initial solution or boundary conditions
     output_file.sol       name of the output file (displacement field)
 
-#####Online tutorial
+#####

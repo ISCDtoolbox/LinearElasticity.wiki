@@ -4,7 +4,7 @@ Elastic is a finite element solver for linear elasticity problems in two and thr
 Contributions are welcomed and encouraged.
 
 * [[Setting up parameters]]
-* [[Tutorials]]
-* [[Tutorial 1: Dirichlet problem]]
+* [[Tutorial 1: general framework]]
+* [[Tutorial 2: Dirichlet problem]]
 * [[Developers doc]]
 * [[Contributions]]

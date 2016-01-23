@@ -4,6 +4,7 @@ We consider a regular domain ```Ω ⊂ Rd``` (d = 2,3), filled with a linear iso
     ∀ξ ∈ S(Rd), Aξ = 2μξ + λtr(ξ),    (1)
 
 where ```S(Rd)``` is the set of real d×d symmetric matrices, and ```λ``` and ```μ``` are the Lamé coefficients of the material.
+
 Equation (1) can be also written in terms of the modulus of elasticity (Young modulus) ```E``` and the Poisson ratio (contraction ratio) ```ν```. These constants are related to ```λ``` and ```μ``` via
 
     E = μ (3λ + 2μ) / (λ+μ)        ν = λ / 2(λ+μ)

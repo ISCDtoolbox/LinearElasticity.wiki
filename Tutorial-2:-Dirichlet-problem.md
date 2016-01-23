@@ -30,18 +30,18 @@ A unit square plate [0,1]x[0,1] fixed at its bottom side labelled '1' and a cons
 The parameter file ```carre.elas``` describing this test conditions must then contain the following lines:
 
     Dirichlet
-    1
-    1 vertex v 0 0
+    1                 # one boundary condition specified
+    1 vertex v 0 0    # vertices labelled '1' set to value (0,0)
 
     Load
-    1
-    2 edges n -0.2
+    1                 # one traction force applied
+    2 edges n -0.2    # edges labelled '2' enjoy a force of modulus 0.2 perpendicularly
  
     gravity
     0 -9.81e2
 
     Lame
     1
-    0 186000. 3400.
+    0 186000. 3400.   # material properties assigned to triangles labelled '0' 
 
 ###### results

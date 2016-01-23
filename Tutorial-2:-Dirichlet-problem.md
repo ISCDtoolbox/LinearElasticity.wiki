@@ -54,4 +54,4 @@ or
     elastic carre.mesh -p carre.elas -o carre.sol
 
 produces the following output:
-![testres1](https://cloud.githubusercontent.com/assets/11386916/12532296/cec70208-c210-11e5-8c8d-3a6c8332d310.png)
+![testres1](https://cloud.githubusercontent.com/assets/11386916/12532303/ff7bace6-c210-11e5-89f5-2268e849d5ac.png)

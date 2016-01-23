@@ -25,7 +25,7 @@ If ```ΓD = ∅``` (resp. ```ΓN = ∅```), the boundary value problem (2) is ca
 Suppose we like to solve problem (1) in a 2d domain discretized by a mesh ```Th``` shown hereafter. 
 A unit square plate [0,1]x[0,1] fixed at its bottom side labelled '1' and a constant traction load ```g``` is applied perpendicularly (along th normal direction) on its top side labelled '2'. The body is subjected to gravity force. Lamé coefficients ```λ``` and ```μ``` are respectively set to 18600 and 3400.
 
-![testcase1](https://cloud.githubusercontent.com/assets/11386916/12532163/0c38b0b8-c20d-11e5-8557-fe4c75bc6203.png)
+<img src="https://cloud.githubusercontent.com/assets/11386916/12532163/0c38b0b8-c20d-11e5-8557-fe4c75bc6203.png" width="300">
 
 The parameter file ```carre.elas``` describing this test conditions must then contain the following lines:
 
@@ -53,7 +53,8 @@ or equivalently
 
     elastic carre.mesh -p carre.elas -o carre.sol
 
-produces the following displacement field: 
-![testres1](https://cloud.githubusercontent.com/assets/11386916/12532303/ff7bace6-c210-11e5-89f5-2268e849d5ac.png)
+produces the following displacement field:
+
+<img src="https://cloud.githubusercontent.com/assets/11386916/12532303/ff7bace6-c210-11e5-89f5-2268e849d5ac.png" width="300">
 
 showing the isovalues of the modulus of the displacement (left) and the deformed body (right).

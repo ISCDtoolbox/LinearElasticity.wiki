@@ -35,7 +35,7 @@ The parameter file ```carre.elas``` describing this test conditions must then co
 
     Load
     1                 # one traction force applied
-    2 edges n -0.2    # edges labelled '2' enjoy a force of modulus 0.2 perpendicularly
+    2 edges n 1000    # edges labelled '2' enjoy a force of modulus 1000 perpendicularly
  
     gravity
     0 -9.81e2
@@ -45,3 +45,13 @@ The parameter file ```carre.elas``` describing this test conditions must then co
     0 186000. 3400.   # material properties assigned to triangles labelled '0' 
 
 ###### results
+running the program elastic with the following arguments
+
+    elastic carre
+
+or
+
+    elastic carre.mesh -p carre.elas -o carre.sol
+
+produces the following output:
+

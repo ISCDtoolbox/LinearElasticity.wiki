@@ -25,3 +25,5 @@ If ```ΓD = ∅``` (resp. ```ΓN = ∅```), the boundary value problem (2) is ca
 Suppose we like to solve problem (1) in a 2d domain discretized by a mesh ```Th```. 
 
 We consider a square plate fixed at its bottom side and we prescribe a displacement field ```u``` at each vertex on its top side. 
+
+###### results

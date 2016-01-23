@@ -44,7 +44,7 @@ The parameter file ```carre.elas``` describing this test conditions must then co
     1
     0 186000. 3400.   # material properties assigned to triangles labelled '0' 
 
-###### results
+###### numerical results
 running the program elastic with the following arguments
 
     elastic carre

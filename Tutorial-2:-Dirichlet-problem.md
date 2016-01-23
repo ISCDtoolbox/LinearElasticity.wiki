@@ -49,7 +49,7 @@ running the program elastic with the following arguments
 
     elastic carre
 
-or
+or equivalently
 
     elastic carre.mesh -p carre.elas -o carre.sol
 

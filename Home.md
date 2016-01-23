@@ -3,15 +3,15 @@
 Elastic is a finite element solver for linear elasticity problems in two and three dimensions of space.
 Contributions are welcomed and encouraged.
 
-* [[Setting up parameters]]
+* [[Setting up parameters]]    
 configuring the parameter file
 
-* [[Tutorial 1: general framework]]
-* [[Tutorial 2: Dirichlet problem]]
+* [[Tutorial 1: general framework]]    
+[[Tutorial 2: Dirichlet problem]]    
 help understand how elastic works
 
-* [[Developers doc]]
+* [[Developers doc]]    
 advanced configuration options and how to call elastic in program files
 
-* [[Contributions]]
+* [[Contributions]]    
 how to contribute to this project

@@ -8,7 +8,8 @@ The deformation of the body ```Ω``` is the unique solution ```u``` to the linea
          Ae(u)n = g on ΓN,   (1)   where    g are surface loads applied on a subset ΓN⊂∂Ω
          Ae(u)n = 0 on Γ,                   Γ ⊂ ∂Ω is traction-free
 
-where ```e(u) := (∇u^t+∇u)/2``` is the linearized strain tensor, and **n** is the unit normal vector to ```∂Ω```, pointing outward ```Ω```. The mechanical model uses also the stress tensor ```A```which is related to ```e(u)``` by Hooke’s law     
+where ```e(u) := (∇u^t+∇u)/2``` is the linearized strain tensor, and **n** is the unit normal vector to ```∂Ω```, pointing outward ```Ω```. The mechanical model uses also the stress tensor ```A```which is related to ```e(u)``` by Hooke’s law
+    
     Ae(u):= 2μe(u) + λ tr(e(u)) I
 
 where ```λ``` and ```μ``` are the Lamé coefficients of the material.

@@ -22,5 +22,5 @@ here, ```e(u) := (∇u^t+∇u)/2``` is the linearized strain tensor, and **n** i
 
 If ```ΓD = ∅``` (resp. ```ΓN = ∅```), the boundary value problem (2) is called a pure traction (resp. pure displacement) problem.
 
-#### Pure displacement problem
+##### a pure displacement problem
 

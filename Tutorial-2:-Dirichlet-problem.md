@@ -20,4 +20,7 @@ The deformation of the body ```Ω``` is the unique solution ```u ∈ H1(Ω)``` t
 
 here, ```e(u) := (∇u^t+∇u)/2``` is the linearized strain tensor, and **n** is the unit normal vector to ```∂Ω```, pointing outward ```Ω```.
 
-#### 
+If ```ΓD = ∅``` (resp. ```ΓN = ∅```), the boundary value problem (2) is called a pure traction (resp. pure displacement) problem.
+
+#### Pure displacement problem
+

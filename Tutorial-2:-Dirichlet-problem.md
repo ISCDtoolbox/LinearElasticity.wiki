@@ -10,7 +10,7 @@ The deformation of the body ```Ω``` is the unique solution ```u``` to the linea
 
 where ```e(u) := (∇u^t+∇u)/2``` is the linearized strain tensor, and **n** is the unit normal vector to ```∂Ω```, pointing outward ```Ω```. The mechanical model uses also the stress tensor ```A```which is related to ```e(u)``` by Hooke’s law
     
-    Ae(u):= 2μe(u) + λ tr(e(u)) I
+    Ae(u) = 2μe(u) + λ tr(e(u)) I
 
 where ```λ``` and ```μ``` are the Lamé coefficients of the material.
 

@@ -22,9 +22,26 @@ Equation (1) can be also written in terms of the modulus of elasticity (Young mo
 If ```ΓD = ∅``` (resp. ```ΓN = ∅```), the boundary value problem (2) is called a pure traction (resp. pure displacement) problem.
 
 ##### a pure displacement problem
-Suppose we like to solve problem (1) in a 2d domain discretized by a mesh ```Th```. 
+Suppose we like to solve problem (1) in a 2d domain discretized by a mesh ```Th``` shown hereafter. 
+A unit square plate [0,1]x[0,1] fixed at its bottom side labelled '1' and a constant traction load ```g``` is applied perpendicularly (along th normal direction) on its top side labelled '2'. The body is subjected to gravity force. Lamé coefficients ```λ``` and ```μ``` are respectively set to 18600 and 3400.
 
-We consider a square plate fixed at its bottom side and we prescribe a displacement field ```u``` at each vertex on its top side. 
 ![testcase1](https://cloud.githubusercontent.com/assets/11386916/12532163/0c38b0b8-c20d-11e5-8557-fe4c75bc6203.png)
+
+The parameter file ```carre.elas``` describing this test conditions must then contain the following lines:
+
+    Dirichlet
+    1
+    1 vertex v 0 0
+
+    Load
+    1
+    2 edges n -0.2
+ 
+    gravity
+    0 -9.81e2
+
+    Lame
+    1
+    0 186000. 3400.
 
 ###### results

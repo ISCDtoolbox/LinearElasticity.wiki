@@ -55,4 +55,5 @@ or
 
 produces the following displacement field: 
 ![testres1](https://cloud.githubusercontent.com/assets/11386916/12532303/ff7bace6-c210-11e5-89f5-2268e849d5ac.png)
+
 showing the isovalues of the modulus of the displacement (left) and the deformed body (right).

@@ -22,3 +22,6 @@ Equation (1) can be also written in terms of the modulus of elasticity (Young mo
 If ```ΓD = ∅``` (resp. ```ΓN = ∅```), the boundary value problem (2) is called a pure traction (resp. pure displacement) problem.
 
 ##### a pure displacement problem
+Suppose we like to solve problem (1) in a 2d domain discretized by a mesh ```Th```. 
+
+We consider a square plate fixed at its bottom side and we prescribe a displacement field ```u``` at each vertex on its top side. 

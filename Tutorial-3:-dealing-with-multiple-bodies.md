@@ -46,4 +46,6 @@ For this test case, parameter file disk.las contains the following lines:
     1
     2 1. 0.01
 
+Figure below show the result, given the velocity field (left), elastic produces the resulting displacement field (right), which is continuous and regular over the whole domain.
+
 

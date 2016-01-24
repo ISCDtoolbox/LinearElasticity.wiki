@@ -10,7 +10,9 @@ Boundary conditions, traction forces, body forces and linear elastic material pr
     gx gy gz
 
     [Lame|Young]
-    nom
-    {label_i [lambda mu|E nu]
+    nbm
+    {label_i [lambda mu|E nu]} i=1, nbm
+
+if the character ```f``` is specified for ```Dirichlet``` or ```Load``` conditions, numerical values are to be found in a file ```data.sol``` that must be specified on the command line: ```-s data.sol```. 
 
 

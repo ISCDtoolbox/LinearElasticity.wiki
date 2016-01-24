@@ -23,7 +23,7 @@ Consider a unit disk composed of materials '2' and '3', subjected to homogeneous
 
 The following figure shows the discretization of the domain as well as the displacement field solving the linear elasticity equation.
 
-<img src="https://cloud.githubusercontent.com/assets/11386916/12536663/f92a6ac6-c2ab-11e5-9470-420ca29935c6.png" width="400">
+<img src="https://cloud.githubusercontent.com/assets/11386916/12536708/1d566d72-c2ad-11e5-8bd4-a615d0da9494.png" width="400">
 
 (**Note**: the displacement is not symmetric with respect to the interface since the material elastic properties differ from one domain to another).
 

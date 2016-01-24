@@ -72,4 +72,4 @@ and run elastic with the billed example
 
 This will produces the output file shown below:
 
-<img src="https://cloud.githubusercontent.com/assets/11386916/12535151/c2008c7e-c279-11e5-8481-1a0804d6c108.png" width="400">
+<img src="https://cloud.githubusercontent.com/assets/11386916/12535151/c2008c7e-c279-11e5-8481-1a0804d6c108.png" width="500">

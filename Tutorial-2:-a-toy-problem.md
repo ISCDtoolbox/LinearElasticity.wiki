@@ -61,7 +61,7 @@ produces the following displacement field:
 
 showing the isovalues of the modulus of the displacement (left) and the deformed body (right).
 
-##### 3d example
+###### a 3d example
 Similar results can be obtained on a 3d body. Go to the directory demos 3d:
 
     cd demos/3d

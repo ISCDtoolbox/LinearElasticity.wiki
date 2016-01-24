@@ -21,9 +21,11 @@ Equation (1) can be also written in terms of the modulus of elasticity (Young mo
 
 If ```ΓD = ∅``` (resp. ```ΓN = ∅```), the boundary value problem (2) is called a pure traction (resp. pure displacement) problem.
 
-##### a pure displacement problem
+##### a mixed problem
 Suppose we like to solve problem (1) in a 2d domain discretized by a mesh ```Th``` shown hereafter. 
-A unit square plate [0,1]x[0,1] fixed at its bottom side labelled '1' and a constant traction load ```g``` is applied perpendicularly (along th normal direction) on its top side labelled '2'. The body is subjected to gravity force. Lamé coefficients ```λ``` and ```μ``` are respectively set to 18600 and 3400.
+A unit square plate [0,1]x[0,1] fixed at its bottom side labelled '1' and a constant traction load ```g``` is applied perpendicularly (along th normal direction) on its top side labelled '2'. The body is subjected to gravity force. Lamé coefficients ```λ``` and ```μ``` are respectively set to 18600 and 3400. 
+
+(**Note**: lateral sides of the square are not subjected to any surface force (```g=0``` in the equation) and are free to move. Such _natural_ Neumann condition  will be automatically satisfied by the program and do not need to be specified).
 
 <img src="https://cloud.githubusercontent.com/assets/11386916/12532163/0c38b0b8-c20d-11e5-8557-fe4c75bc6203.png" width="400">
 

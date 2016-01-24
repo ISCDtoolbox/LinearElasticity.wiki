@@ -10,10 +10,12 @@ to specify the desired properties. Likewise, prescribe any Dirichlet and/or Neum
 
     Dirichlet
     1
-    1 vertex v 0. 0.      # homogeneous Dirichlet boundary cond. supplied at mesh vertices labelled '1'
+    1 vertex v 0. 0.      # homogeneous Dirichlet cond. at mesh vertices labelled '1'
 
     Load
     1
-    10 vertex v 0.1 0.1   # traction force along a specific direction at mesh vertices labelles '10'
+    10 vertex v 0.1 0.1   # directional traction force at mesh vertices labelled '10'
 
 ###### numerical results
+Such specifications applied on the unit disk example:
+

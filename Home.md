@@ -7,7 +7,7 @@ Contributions are welcomed and encouraged.
 configuring the parameter file
 
 * [[Tutorial 1: general framework]]    
-[[Tutorial 2: Dirichlet problem]]    
+[[Tutorial 2: a toy problem]]    
 help understand how elastic works
 
 * [[Developers doc]]    

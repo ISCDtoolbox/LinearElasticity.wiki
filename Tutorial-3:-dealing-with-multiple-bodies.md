@@ -28,6 +28,6 @@ The following figure shows the discretization of the domain as well as the displ
 (**Note**: the displacement field is not symmetric with respect to the interface since the material elastic properties differ from one domain to another).
 
 ##### Solving in one subdomain
-A similar approach can be used to resolve the linear elasticity in a subset of the multiple subdomains composing a material body. This may be interesting in certain cases. For instance, given a velocity (or any vector) field in a subdomain, you can extend it to the whole domain by solving the linear elasticity equation in the remaining part. To this end, in the parameter file simply supply the information about the domain in which you like to solve the problem.
+A similar approach can be used to resolve the linear elasticity in a subset of the multiple subdomains composing a material body. This may be interesting in certain cases. For instance, given a velocity field (or any vector field) in a subdomain, you can extend this field continuously and regularly to the whole domain by solving the linear elasticity equation in the remaining part. To this end, in the parameter file simply supply the information about the domain in which you like to solve the problem.
 
 ###### numerical results

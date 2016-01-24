@@ -47,7 +47,7 @@ The parameter file ```carre.elas``` describing this test conditions must then co
     0 186000. 3400.   # material properties assigned to triangles labelled '0' 
 
 ###### numerical results
-running the program elastic with the following arguments
+Running the program elastic with the following arguments
 
     elastic carre
 
@@ -60,3 +60,10 @@ produces the following displacement field:
 <img src="https://cloud.githubusercontent.com/assets/11386916/12532303/ff7bace6-c210-11e5-89f5-2268e849d5ac.png" width="400">
 
 showing the isovalues of the modulus of the displacement (left) and the deformed body (right).
+
+##### 3d example
+Similar results can be obtained on a 3d body. Go to the directory demos 3d:
+
+    cd demos/3d
+
+and run elastic on  

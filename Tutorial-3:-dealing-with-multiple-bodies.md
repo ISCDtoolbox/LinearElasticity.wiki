@@ -17,7 +17,6 @@ to specify the desired properties. Likewise, prescribe any Dirichlet and/or Neum
     10 vertex v 0.1 0.1   # directional traction force at mesh vertices labelled '10'
 
 ###### numerical results
-Such specifications applied on the unit disk example:
+Consider a unit disk composed of materials '2' and '3', subjected to homogeneous Dirichlet conditions on its outer boundary '1' and to a traction load along its internal interface '10'.
 
-<img source="https://cloud.githubusercontent.com/assets/11386916/12536663/f92a6ac6-c2ab-11e5-9470-420ca29935c6.png" width="400">
-
+<img src="https://cloud.githubusercontent.com/assets/11386916/12536663/f92a6ac6-c2ab-11e5-9470-420ca29935c6.png" width="400">

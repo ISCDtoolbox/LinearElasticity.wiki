@@ -66,7 +66,7 @@ Similar results can be obtained on a 3d body. Go to the directory demos 3d:
 
     cd demos/3d
 
-and run elastic with the billed example
+and run elastic with the ```billed``` example
 
     elastic biel3d.mesh 
 

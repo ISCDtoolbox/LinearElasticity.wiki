@@ -31,3 +31,8 @@ The following figure shows the discretization of the domain as well as the displ
 A similar approach can be used to resolve the linear elasticity in a subset of the multiple subdomains composing a material body. This may be interesting in certain cases. For instance, given a velocity field (or any vector field) in a subdomain, you can extend this field continuously and regularly to the whole domain by solving the linear elasticity equation in the remaining part. To this end, in the parameter file simply supply the information about the domain in which you like to solve the problem.
 
 ###### numerical results
+Given a velocity field defined in subdomain '3' (figure, left) we like to extend it to the subdomain '3'. The initial velocity field is given in file ```disk.sol```, the output file containing the extended displacement field will be named ```disk.new.sol```. In the terminal, type the following command:
+
+    elastic disk.mesh -s disk.sol -o disk.new.sol
+
+ 

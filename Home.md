@@ -8,6 +8,7 @@ configuring the parameter file
 
 * [[Tutorial 1: general framework]]    
 [[Tutorial 2: a toy problem]]    
+[[Tutorial 3: dealing with multiple bodies]]    
 help understand how elastic works
 
 * [[Developers doc]]    

@@ -19,3 +19,5 @@ to specify the desired properties. Likewise, prescribe any Dirichlet and/or Neum
 ###### numerical results
 Such specifications applied on the unit disk example:
 
+<img source="https://cloud.githubusercontent.com/assets/11386916/12536663/f92a6ac6-c2ab-11e5-9470-420ca29935c6.png" width="400">
+

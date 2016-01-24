@@ -66,4 +66,10 @@ Similar results can be obtained on a 3d body. Go to the directory demos 3d:
 
     cd demos/3d
 
-and run elastic on  
+and run elastic with the billed example
+
+    elastic biel3d.mesh 
+
+This will produces the output file shown below:
+
+<img src="https://cloud.githubusercontent.com/assets/11386916/12535151/c2008c7e-c279-11e5-8481-1a0804d6c108.png" width="400">

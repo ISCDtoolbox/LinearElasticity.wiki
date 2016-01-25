@@ -6,5 +6,30 @@ Elastic can be used as a function in library, which can be called by another cod
 This section explains how to interface elastic in C/C++
 
 ##### Building elastic as a library
-Elastic can be build as a dynamic (shared) library, which can be called from an application or a scripting language. It will be dynamically loaded at run time.
+Elastic can be build as a dynamic (shared) library, which can be called from an application or a scripting language. It will be dynamically loaded at run time. In a terminal, enter the directory ```LinearElasticity/build``` and type
+
+    make 
+
+this command should produce a result like:
+
+      Building C object CMakeFiles/Elas.dir/sources/elasti1_2d.c.o
+      [ 20%] Linking C shared library libElas.dylib
+      [ 80%] Built target Elas
+      [ 90%] Linking C executable elastic
+      [100%] Built target elastic
+
+Then, to install the library and executable files, enter:
+
+     make install
+
+and you get the following message:
+
+    [ 80%] Built target Elas
+    [100%] Built target elastic
+    Install the project...
+    -- Install configuration: ""
+    -- Installing: /Users/logname/lib/libElas.dylib
+    -- Up-to-date: /Users/logname/include/elastic.h
+    -- Up-to-date: /Users/logname/include/ls_calls.h
+    -- Installing: /Users/logname/bin/elastic
 

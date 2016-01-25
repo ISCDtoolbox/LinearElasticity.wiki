@@ -10,7 +10,7 @@ Elastic can be build as a dynamic (shared) library, which can be called from an 
 
     make 
 
-this command should produce a result like:
+this command should produce a result like (on a Mac OS X):
 
     Building C object CMakeFiles/Elas.dir/sources/elasti1_2d.c.o
     [ 20%] Linking C shared library libElas.dylib
@@ -22,7 +22,7 @@ Then, to install the library and executable files, enter:
 
     make install
 
-and you get the following message:
+and you get the following message (on a Mac OS X):
 
     [ 80%] Built target Elas
     [100%] Built target elastic
@@ -33,3 +33,4 @@ and you get the following message:
     -- Up-to-date: /Users/logname/include/ls_calls.h
     -- Installing: /Users/logname/bin/elastic
 
+(**Note** that for a shared library to be called by a program, all the auxiliary libraries it depends on must also exist as shared libraries, for instance ```libCommons.dylib``` or ```libCommons.so```).

@@ -12,15 +12,15 @@ Elastic can be build as a dynamic (shared) library, which can be called from an 
 
 this command should produce a result like:
 
-      Building C object CMakeFiles/Elas.dir/sources/elasti1_2d.c.o
-      [ 20%] Linking C shared library libElas.dylib
-      [ 80%] Built target Elas
-      [ 90%] Linking C executable elastic
-      [100%] Built target elastic
+    Building C object CMakeFiles/Elas.dir/sources/elasti1_2d.c.o
+    [ 20%] Linking C shared library libElas.dylib
+    [ 80%] Built target Elas
+    [ 90%] Linking C executable elastic
+    [100%] Built target elastic
 
 Then, to install the library and executable files, enter:
 
-     make install
+    make install
 
 and you get the following message:
 

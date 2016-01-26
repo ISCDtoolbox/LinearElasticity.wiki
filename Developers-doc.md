@@ -6,7 +6,7 @@ Elastic can be used as a function in library, which can be called by another cod
 This section explains how to interface elastic in C/C++
 
 ##### Building elastic as a library
-Elastic can be build as a dynamic (shared) library, which can be called from an application or a scripting language. It will be dynamically loaded at run time. In a terminal, enter the directory ```LinearElasticity/build``` and type
+Elastic can be build as a dynamic (shared) library, which can be called from an application or a scripting language. It will be dynamically linked to the other program and loaded at run time. In a terminal, enter the directory ```LinearElasticity/build``` and type
 
     make 
 
@@ -34,3 +34,11 @@ and you get the following message (on a Mac OS X):
     -- Installing: /Users/logname/bin/elastic
 
 (**Note** that for a shared library to be called by a program, all the auxiliary libraries it depends on must also exist as shared libraries, for instance ```libCommons.dylib``` or ```libCommons.so```).
+
+The library must be located at a place where the calling program can find it. By convention a shared library has a special name called ```soname```. The soname has the prefix ```lib```, the name of the library, the suffix ```.so```, followed eventually by a period and a version number that is incremented whenever modifications are made. In Linux, the environnement variable
+
+    LD_LIBRARY_PATH
+
+is a colon-separated set of directories where libraries should be searched for first, before the standard set of directories. Set this variable to the path where your elastic library has to be found.
+
+##### Linking a program with elastic

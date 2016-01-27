@@ -90,3 +90,45 @@ int main(int argc,char *argv[]) {
   return(0);
 }
 ```
+
+The main program loads the mesh, assign boundary conditions, body forces and surface loads and call the module ```LS_elastic``` to solve the problem.
+
+The function ```loadMesh``` must contain the following lines (in 2d):
+```c++
+LSst *loadMesh(pMesh mesh) {
+  LSst     *lsst;
+  double    c[2];
+  int       k,i,int,ref,dim,ver,v[3];
+  char      data[256];
+
+  strcpy(data,mesh->name);
+  if (!(inm = GmfOpenMesh(data,GmfRead,&ver,&dim)) ) {
+    fprintf(stderr," # %s: file not found.\n",data);
+    return(0);
+  }
+  fprintf(stdout,"    %s:",data);
+
+  mesh->np = GmfStatKwd(inm,GmfVertices);
+  mesh->nt = GmfStatKwd(inm,GmfTriangles);
+
+  lsst = LS_init(dim,ver,P1,0);           /* memory allocation */ 
+  LS_mesh(lsst,mesh->np,0,mesh->nt,0);    /* only vertices and triangles, no edges and tetra */
+
+  /* read vertices */
+  GmfGotoKwd(inm,GmfVertices);
+  for (k=1; k<=np; k++) {
+    GmfGetLin(inm,GmfVertices,&c[0],&c[1],&ref);  /* read coordinates and label */
+    LS_addVer(lsst,k,c,ref);                      /* store vertex k in mesh */
+  }
+  /* read triangles */
+  GmfGotoKwd(inm,GmfTriangles);
+  for (k=1; k<=nt; k++) {
+    GmfGetLin(inm,GmfTriangles,&v[0],&v[1],&v[2],&ref);
+    LS_addTri(lsst,k,v,ref);
+  }
+  GmfCloseMesh(inm);
+  fprintf(stdout," %d vertices, %d triangles\n",np,nt);
+
+  return(lsst);
+}
+```

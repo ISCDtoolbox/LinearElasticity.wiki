@@ -112,7 +112,7 @@ LSst *loadMesh(pMesh mesh) {
   mesh->nt = GmfStatKwd(inm,GmfTriangles);
 
   lsst = LS_init(dim,ver,P1,0);           /* memory allocation */ 
-  LS_mesh(lsst,mesh->np,0,mesh->nt,0);    /* only vertices and triangles, no edges and tetra */
+  LS_mesh(lsst,np,0,nt,0);    /* only vertices and triangles, no edges and tetra */
 
   /* read vertices */
   GmfGotoKwd(inm,GmfVertices);

@@ -42,3 +42,51 @@ The library must be located at a place where the calling program can find it. By
 is a colon-separated set of directories where libraries should be searched for first, before the standard set of directories. Set this variable to the path where your elastic library has to be found.
 
 ##### Linking a program with elastic
+You may be interested in called elastic as a library function in your own C/C++ code. This can be easily achieved by including the following header in your source code:
+
+    #include "ls_calls.h"
+
+Here is an example of a main routine that calls elastic library functions:
+```c++
+int main(int argc,char *argv[]) {
+  Mesh    mesh;
+  LSst    *lsst;
+  double  v[2];
+  int     ier,np,na,nt,ne;
+
+  memset(&mesh,0,sizeof(Mesh));                  /* default values */
+  if ( !parsar(argc,argv,&mesh) )  return(1);    /* parse arguments in command line */
+
+  fprintf(stdout,"  -- Test Elastic from library\n");
+  fprintf(stdout,"\n - LOADING DATA\n");
+  lsst = loadMesh(&mesh);                        /* load mesh file */
+  if ( !lsst )  return(1);
+  fprintf(stdout," - COMPLETED.\n");
+
+  /* assign boundary conditions */
+  fprintf(stdout,"\n ** MODULE TEST ELASTIC\n");
+  LS_setPar(lsst,'+',0);                         /* verbosity set to '+' */
+  v[0] = 0.0;   v[1] =  0.0;                     /* Dirichlet boundary conditions */
+  LS_setBC(lsst,Dirichlet,1,'v',LS_ver,v);       /* on vertices labelled '1' */
+  v[0] = 0.0;   v[1] = -0.2;
+  LS_setBC(lsst,Dirichlet,2,'v',LS_ver,v);       /* on vertices labelled '2' */
+  
+  /* body force */
+  v[0] = 0.0;   v[1] = -9.81;
+  LS_setGra(lsst,v);                             /* set gravity vector */
+
+  LS_setLame(lsst,0,1000.,1000.);                /* assign material properties */
+
+  /* solve linear elasticity */
+  if ( !LS_elastic(last) )  return(1);
+  LS_stop(lsst);
+  fprintf(stdout," ** COMPLETED\n\n");
+
+  /* write out solution */
+  fprintf(stdout," - WRITING DATA\n");
+  if ( !saveSol(&mesh,last) )  return(1);
+  fprintf(stdout," - COMPLETED\n");
+
+  return(0);
+}
+```

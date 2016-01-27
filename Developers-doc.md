@@ -78,13 +78,13 @@ int main(int argc,char *argv[]) {
   LS_setLame(lsst,0,1000.,1000.);                /* assign material properties */
 
   /* solve linear elasticity */
-  if ( !LS_elastic(last) )  return(1);
+  if ( !LS_elastic(lsst) )  return(1);
   LS_stop(lsst);
   fprintf(stdout," ** COMPLETED\n\n");
 
   /* write out solution */
   fprintf(stdout," - WRITING DATA\n");
-  if ( !saveSol(&mesh,last) )  return(1);
+  if ( !saveSol(&mesh,lsst) )  return(1);
   fprintf(stdout," - COMPLETED\n");
 
   return(0);

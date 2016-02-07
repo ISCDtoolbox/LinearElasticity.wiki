@@ -23,7 +23,7 @@ Suppose you want to assign homogenous and non-homogeneous Dirichlet boundary con
     1 vertex v 0 0    # vertices labelled '1' set value (0,0) to displacement
     2 vertex v 0 -1
     Gravity
-    0  -9.81
+    0.0 -9.81
     Lame
     1
     0 186000. 3400.   # material properties assigned to triangles labelled '0' 

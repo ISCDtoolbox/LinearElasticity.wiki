@@ -19,7 +19,7 @@ if the character ```f``` is specified for ```Dirichlet``` or ```Load``` conditio
 Suppose you want to assign homogenous and non-homogeneous Dirichlet boundary conditions on parts of the boundary and no Neumann condition. Write the following lines in the parameter file:
 
     Dirichlet
-    1                 # two boundary conditions specified
+    2                 # two boundary conditions specified
     1 vertex v 0 0    # vertices labelled '1' set value (0,0) to displacement
     2 vertex v 0 -1
     Gravity

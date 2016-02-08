@@ -75,7 +75,7 @@ int main(int argc,char *argv[]) {
   v[0] = 0.0;   v[1] = -9.81;
   LS_setGra(lsst,v);                             /* set gravity vector */
 
-  LS_setLame(lsst,0,1000.,1000.);                /* assign material properties */
+  LS_setLame(lsst,0,186000.0,3400.0);            /* assign material properties */
 
   /* solve linear elasticity */
   if ( !LS_elastic(lsst) )  return(1);

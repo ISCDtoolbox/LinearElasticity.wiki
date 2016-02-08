@@ -132,3 +132,45 @@ LSst *loadMesh(pMesh mesh) {
   return(lsst);
 }
 ```
+and the routine to save the solution
+```c++
+/* save solution */
+int saveSol(pMesh mesh,LSst *lsst) {
+  double      *u,buf[2];
+  int          i,k,ia,outm,type,typtab[GmfMaxTyp];
+  char        *ptr,data[128];
+
+  strcpy(data,mesh->name);
+  ptr = strstr(data,".mesh");
+  if ( ptr )  {
+    *ptr = '\0';
+    strcat(data,".sol");
+  }
+  else {
+    ptr = strstr(data,".sol");
+    if ( !ptr )  strcat(data,".sol");
+  }
+
+  if ( !(outm = GmfOpenMesh(data,GmfWrite,mesh->ver,mesh->dim)) ) {
+    fprintf(stderr," # unable to open %s\n",data);
+    return(0);
+  }
+  fprintf(stdout,"    %s:",data);
+
+  mesh->ver = GmfDouble;
+  type = 1;
+  typtab[0] = GmfVec;
+
+  GmfSetKwd(outm,GmfSolAtVertices,mesh->np,type,typtab);
+  u = LS_getSol(lsst);
+  for (k=0; k<mesh->np; k++) {
+    ia = mesh->dim*k;
+    for (i=0; i<mesh->dim; i++)  buf[i] = u[ia+i];
+    GmfSetLin(outm,GmfSolAtVertices,buf);
+  }
+  GmfCloseMesh(outm);
+  fprintf(stdout," %d data vectors\n",mesh->np);
+
+  return(1);
+}
+```
